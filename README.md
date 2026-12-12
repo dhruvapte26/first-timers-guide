@@ -7,6 +7,17 @@
 [![Forks](https://img.shields.io/github/forks/the-ethan-hunt/first-timers-guide.svg)](https://github.com/the-ethan-hunt/first-timers-guide/network)
 [![Stargazers](https://img.shields.io/github/stars/the-ethan-hunt/first-timers-guide.svg)](https://github.com/the-ethan-hunt/first-timers-guide/stargazers)
 
+### Website
+
+The website is hosted with GitHub Pages from the root of the `master` branch (`index.html` and `_resources/`):
+https://the-ethan-hunt.github.io/first-timers-guide/
+
+To publish it, a repository admin enables GitHub Pages in the repository settings (Settings, then Pages) with the
+`master` branch and `/ (root)` folder as the source. No build step is needed. The `.nojekyll` file at the
+repository root keeps Jekyll from ignoring the `_resources/` stylesheet and script.
+
+Serving at https://the-ethan-hunt.github.io/ without the repository path would require renaming this repository
+to `the-ethan-hunt.github.io` in the repository settings, which cannot be done from the code in this repository.
 
 ### Contents
 
@@ -79,7 +90,7 @@ You may want to take a look at other articles too:
     - [mySQL](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/databases/mysql.md)
     - [SQLAlchemy intro](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/databases/SQLAlchemy_intro.md)
 - Data Science
-    - [Hidden Markov Model](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/data_science/Hidden_Markov_Model.md)
+    - [Hidden Markov Model](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/data_science/Hidden%20Markov%20Model.md)
     - Data Visualization
         - [D3](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/data_science/data_visualization/D3.md)
         - [DataHero](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/data_science/data_visualization/DataHero.md)
@@ -123,10 +134,10 @@ You may want to take a look at other articles too:
     - [Package Manager](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/DevOps/Package_Manager.md)
     - [Vagrant](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/DevOps/Vagrant.md)
 - Game Development
-    - [Blender](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game_Development/Blender.md)
-    - [Godot](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game_Development/Godot.md)
-    - [Unity](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game_Development/Unity.md)
-    - [Unreal](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game_Development/Unreal.md)
+    - [Blender](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game%20Development/Blender.md)
+    - [Godot](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game%20Development/Godot.md)
+    - [Unity](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game%20Development/Unity.md)
+    - [Unreal](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Game%20Development/Unreal.md)
 - Issue Tracking
     - [Bugzilla](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/issue_tracking/Bugzilla.md)
     - [Jira](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/issue_tracking/Jira.md)
@@ -137,7 +148,7 @@ You may want to take a look at other articles too:
     - [Turing Test](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/logic/Turing_Test.md)
 - Networking
     - [Blockchain](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Networking/Blockchain.md)
-    - [IP Addresses](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Networking/IP_addresses.md)
+    - [IP Addresses](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Networking/IP_adresses.md)
 - Open Source Software
     - [Open Source Software](https://github.com/the-ethan-hunt/first-timers-guide/blob/master/guides/Open_Source_Software/OpenSourceSoftware.md)
 - Programming Paradigm
